@@ -93,6 +93,7 @@ brew install git        # installs git
 brew install hk         # git hook and pre-commit lint manager
 brew install imagemagick # image maniplulation
 brew install jq         # parsing json
+brew install jupytext # jupyter notebooks as markdown
 brew install lua        # installs lua
 brew install mas        # CLI for MacOS App Store
 brew install pandoc     # document conversion
